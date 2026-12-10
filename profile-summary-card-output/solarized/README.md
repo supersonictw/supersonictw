@@ -52,13 +52,3 @@
 ```
 
     
-
----
-
-![](./4-productive-time.svg)
-
-```
-![](https://raw.githubusercontent.com/supersonictw/supersonictw/main/profile-summary-card-output/solarized/4-productive-time.svg)
-```
-
-    
